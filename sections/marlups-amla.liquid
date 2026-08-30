@@ -1,0 +1,66 @@
+{%- comment -%}
+  MARLUPS — Amla Estratto di Superfrutto
+  Pagina prodotto completa. Il markup è diviso in snippet (marlups-NN-*)
+  per restare ben sotto il limite di peso dei file .liquid di Shopify.
+{%- endcomment -%}
+
+{%- liquid
+  assign p = product
+  if p == blank and section.settings.product_handle != blank
+    assign p = all_products[section.settings.product_handle]
+  endif
+  if p == blank
+    assign p = collections.all.products.first
+  endif
+
+  assign default_variant = p.selected_or_first_available_variant
+  if section.settings.preselect_second and p.variants.size > 1
+    assign default_variant = p.variants[1]
+  endif
+
+  assign bundle_images = 'el-amla-b1.webp,el-amla-b2g1.webp,el-amla-b3g2.webp' | split: ','
+  assign bundle_tags = section.settings.bundle_tags | split: ','
+-%}
+
+{% render 'marlups-00-cart-drawer' %}
+{% render 'marlups-01-header' %}
+{% render 'marlups-02-announcement' %}
+{% render 'marlups-03-product', p: p, default_variant: default_variant, bundle_images: bundle_images, bundle_tags: bundle_tags %}
+{% render 'marlups-04-review-slider' %}
+{% render 'marlups-05-faq' %}
+{% render 'marlups-06-image-content' %}
+{% render 'marlups-07-usp' %}
+{% render 'marlups-08-stages' %}
+{% render 'marlups-09-graph' %}
+{% render 'marlups-10-timeline' %}
+{% render 'marlups-11-counter' %}
+{% render 'marlups-12-reviews' %}
+{% render 'marlups-13-footer' %}
+
+{% schema %}
+{
+  "name": "MARLUPS Amla",
+  "settings": [
+    {
+      "type": "text",
+      "id": "product_handle",
+      "label": "Handle prodotto (fallback)",
+      "default": "amla-estratto-di-superfrutto",
+      "info": "Usato solo se la sezione non è su un template prodotto."
+    },
+    {
+      "type": "checkbox",
+      "id": "preselect_second",
+      "label": "Preseleziona il secondo bundle",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "bundle_tags",
+      "label": "Etichette bundle (separate da virgola)",
+      "default": ",Il Più Scelto,Spedizione Gratuita"
+    }
+  ],
+  "presets": [{ "name": "MARLUPS Amla" }]
+}
+{% endschema %}

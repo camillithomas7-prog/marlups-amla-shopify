@@ -1,0 +1,9 @@
+{
+  "general": {
+    "meta": { "tags": "Tag: {{ tags }}", "page": "Pagina {{ page }}" },
+    "404": { "title": "Pagina non trovata" },
+    "search": { "title": "Ricerca" }
+  },
+  "products": { "product": { "add_to_cart": "Aggiungi al carrello" } },
+  "cart": { "general": { "title": "Il tuo carrello", "empty": "Il carrello è vuoto" } }
+}

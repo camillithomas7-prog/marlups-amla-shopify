@@ -1,0 +1,17 @@
+<div class="marlups-basic">
+  <h1>Il tuo carrello</h1>
+  {%- if cart.item_count == 0 -%}
+    <p>Il carrello è vuoto. <a href="/">Torna al negozio</a></p>
+  {%- else -%}
+    <form action="/cart" method="post">
+      {%- for item in cart.items -%}
+        <div class="marlups-cart-row">
+          <a href="{{ item.url }}">{{ item.product.title }} — {{ item.variant.title }}</a>
+          <span>{{ item.quantity }} × {{ item.final_price | money }}</span>
+        </div>
+      {%- endfor -%}
+      <p><strong>Totale: {{ cart.total_price | money }}</strong></p>
+      <button type="submit" name="checkout">Vai alla cassa</button>
+    </form>
+  {%- endif -%}
+</div>

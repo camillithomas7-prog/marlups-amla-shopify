@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 320 265" height="265" width="320" font-family="Poppins, Jost, sans-serif">
+  <!-- area chiara sotto la curva verde -->
+  <path fill="#F5FAF5" d="M25 237V31L36.73 39.46C119.19 98.97 218.31 131 320 131V237H25Z"></path>
+
+  <!-- legenda -->
+  <rect x="106" y="16" width="10" height="10" rx="2" fill="#2FA24A"></rect>
+  <text x="122" y="25" font-size="11" font-weight="500" fill="#0C482B">Con l'Amla di MARLUPS</text>
+  <rect x="106" y="36" width="10" height="10" rx="2" fill="#A3261F"></rect>
+  <text x="122" y="45" font-size="11" font-weight="500" fill="#0C482B">Vita moderna</text>
+
+  <!-- assi -->
+  <path stroke="#C9D8CC" stroke-width="1" stroke-linecap="round" d="M25 31V237H320"></path>
+
+  <!-- curva verde (MARLUPS) -->
+  <path stroke="#2FA24A" stroke-width="2.4" stroke-linecap="round" fill="none"
+        d="M25 31C60 78 110 112 175 125C230 136 275 130 320 131"></path>
+
+  <!-- curva rossa (vita moderna) -->
+  <path stroke="#A3261F" stroke-width="2.4" stroke-linecap="round" fill="none"
+        d="M25 31C58 92 96 148 150 180C205 212 265 228 320 235"></path>
+
+  <!-- etichette assi -->
+  <text x="14" y="134" font-size="10.5" font-weight="500" fill="#0C482B"
+        transform="rotate(-90 14 134)" text-anchor="middle">Rigenerazione Cellulare</text>
+  <text x="172" y="258" font-size="10.5" font-weight="500" fill="#0C482B" text-anchor="middle">Età</text>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "main": {
+      "type": "marlups-amla",
+      "settings": {
+        "product_handle": "amla-estratto-di-superfrutto",
+        "preselect_second": true,
+        "bundle_tags": ",Il Più Scelto,Spedizione Gratuita"
+      }
+    }
+  },
+  "order": ["main"]
+}
